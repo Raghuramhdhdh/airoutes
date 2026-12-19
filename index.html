@@ -1115,6 +1115,61 @@ html { --ease-b56d90: linear(0, 0.11 2.1%, 0.218 4.3%, 0.319 6.5%, 0.413 8.7%, 0
     100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
   }
 </style>
+
+<style id="airoutes-fit-left-polish">
+  /* 1. Compact hero vertical fit so everything sits cleanly inside 100vh */
+  .op__first {
+    padding-top: 66px !important;
+    padding-bottom: 24px !important;
+  }
+  .ar-hero-svg {
+    max-width: 920px !important;
+  }
+  .op__grid {
+    margin-top: 16px !important;
+  }
+  .op__base,
+  .op__head .m-sticker {
+    max-height: 330px !important;
+  }
+
+  /* 2. Move floating dock to bottom-right so it never overlaps center card */
+  .ar-dock {
+    left: auto !important;
+    right: 20px !important;
+    bottom: 16px !important;
+    transform: none !important;
+  }
+
+  /* 3. Dynamic angled positions & entrance animations on Left Side */
+  .op__tape {
+    transform: rotate(-3.2deg) !important;
+    animation: arTapeIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both !important;
+  }
+  .op__tape:hover {
+    transform: rotate(-1deg) translate3d(4px, -3px, 0) scale(1.02) !important;
+  }
+  @keyframes arTapeIn {
+    0%   { opacity: 0; transform: rotate(-7deg) translate3d(-36px, 16px, 0); }
+    100% { opacity: 1; transform: rotate(-3.2deg) translate3d(0, 0, 0); }
+  }
+
+  .op__side .m-card {
+    transform: rotate(2.8deg) !important;
+    animation: arLeftCardIn 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.32s both !important;
+  }
+  .op__side .m-card:hover {
+    transform: rotate(0.5deg) translate3d(0, -6px, 0) scale(1.03) !important;
+  }
+  @keyframes arLeftCardIn {
+    0%   { opacity: 0; transform: perspective(900px) rotateY(-18deg) rotate(6deg) translate3d(-30px, 24px, 0); }
+    100% { opacity: 1; transform: perspective(900px) rotateY(0deg) rotate(2.8deg) translate3d(0, 0, 0); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .op__tape, .op__side .m-card { animation: none !important; }
+  }
+</style>
 </head>
 <body>
 <a class="u-skip" href="#main">Skip to content</a>
