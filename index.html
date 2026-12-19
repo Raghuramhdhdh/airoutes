@@ -1170,6 +1170,87 @@ html { --ease-b56d90: linear(0, 0.11 2.1%, 0.218 4.3%, 0.319 6.5%, 0.413 8.7%, 0
     .op__tape, .op__side .m-card { animation: none !important; }
   }
 </style>
+
+<style id="airoutes-mobile-opt">
+  html, body {
+    overflow-x: clip !important;
+    max-width: 100% !important;
+  }
+
+  @media (max-width: 900px) {
+    .op__first {
+      padding: 76px 18px 36px !important;
+      min-height: auto !important;
+    }
+    .ar-hero-svg {
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+    .op__grid {
+      grid-template-columns: 1fr !important;
+      gap: 24px !important;
+      margin-top: 20px !important;
+    }
+    .op__head {
+      order: 1 !important;
+      max-width: 300px !important;
+    }
+    .op__side {
+      order: 2 !important;
+      justify-items: center !important;
+      gap: 18px !important;
+    }
+    .op__intro {
+      order: 3 !important;
+      text-align: center !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+    }
+    .op__tape {
+      transform: none !important;
+      max-width: 100% !important;
+      flex-wrap: wrap !important;
+      justify-content: center !important;
+      text-align: center !important;
+      padding: 10px 14px !important;
+    }
+    .op__side .m-card {
+      transform: none !important;
+      max-width: 260px !important;
+      width: 100% !important;
+    }
+    .op__first .m-bubble {
+      right: 8px !important;
+      top: 10px !important;
+      font-size: 11px !important;
+      padding: 6px 12px !important;
+    }
+    #outcome-lab {
+      margin: 0 16px 64px !important;
+      padding: 28px 20px !important;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .ar-nav-svg {
+      height: 22px !important;
+    }
+    header .m-btn {
+      padding: 8px 14px !important;
+      font-size: 12px !important;
+      min-height: 38px !important;
+    }
+    .op__base,
+    .op__head .m-sticker {
+      max-height: 280px !important;
+    }
+    .op__intro,
+    .op__intro p {
+      font-size: 15px !important;
+    }
+  }
+</style>
 </head>
 <body>
 <a class="u-skip" href="#main">Skip to content</a>
