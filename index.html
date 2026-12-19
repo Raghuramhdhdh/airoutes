@@ -1087,6 +1087,34 @@ html { --ease-b56d90: linear(0, 0.11 2.1%, 0.218 4.3%, 0.319 6.5%, 0.413 8.7%, 0
     50%      { background-position: 50% 100%; }
   }
 </style>
+
+<style id="airoutes-svg-logo-css">
+  .ar-hero-svg {
+    display: block;
+    width: 100%;
+    max-width: 1180px;
+    height: auto;
+    margin: 0 auto;
+    overflow: visible;
+  }
+  .ar-nav-svg {
+    display: block;
+    height: 28px;
+    width: auto;
+  }
+  .ar-hero-svg .ar-glyph {
+    transform-origin: center bottom;
+    animation: arGsapUp 0.9s cubic-bezier(0.16, 1.28, 0.3, 1) both;
+  }
+  .ar-hero-svg .ar-plane {
+    transform-origin: 495px 34px;
+    animation: arPlaneFly 0.95s cubic-bezier(0.34, 1.56, 0.64, 1) 0.35s both;
+  }
+  @keyframes arPlaneFly {
+    0%   { opacity: 0; transform: translate3d(-26px, 20px, 0) scale(0.6); }
+    100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  }
+</style>
 </head>
 <body>
 <a class="u-skip" href="#main">Skip to content</a>
@@ -1111,7 +1139,27 @@ html { --ease-b56d90: linear(0, 0.11 2.1%, 0.218 4.3%, 0.319 6.5%, 0.413 8.7%, 0
 <!-- navigation: fixed bar: pink wordmark, Free counseling button and a menu button; full-screen menu with seven links, address and phone; hides on scroll down -->
 <header id="navigation" data-8b-section="navigation">
   <div class="nav__bar" data-8b-bar="hide" data-8b-bar-after="152px">
-    <a class="nav__logo" href="#opening" aria-label="AIroutes, back to the top">AIroutes</a>
+    <a class="nav__logo" href="#opening" aria-label="AIroutes, back to the top"><svg class="ar-nav-svg" viewBox="0 0 540 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AIroutes">
+  <defs>
+    <linearGradient id="arGrad-nav" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7B8FF"/>
+      <stop offset="55%" stop-color="#F6F3EB"/>
+      <stop offset="100%" stop-color="#B9F5D8"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometric A chevron with rounded top and centered dot -->
+  <path class="ar-glyph" d="M18 106 L58 22 C62 14 70 14 74 22 L114 106 H92 L66 48 L40 106 Z" fill="url(#arGrad-nav)"/>
+  <circle class="ar-glyph" cx="66" cy="92" r="11" fill="url(#arGrad-nav)"/>
+  <!-- Bold vertical I bar -->
+  <rect class="ar-glyph" x="124" y="16" width="22" height="90" rx="2" fill="url(#arGrad-nav)"/>
+  <!-- Clean light geometric 'routes' -->
+  <text class="ar-glyph" x="160" y="104" fill="url(#arGrad-nav)" font-family="'Inter', 'Schibsted Grotesk', Arial, sans-serif" font-size="104" font-weight="300" letter-spacing="-3">routes</text>
+  <!-- 2-tone Gold Paper Plane -->
+  <g class="ar-plane">
+    <polygon points="468,36 522,12 496,56 486,40" fill="#FBBF24"/>
+    <polygon points="486,40 522,12 496,56" fill="#D97706"/>
+  </g>
+</svg></a>
     <div class="nav__actions">
       <a class="m-btn" href="#contact"><span class="m-btn__label">Free counseling</span></a>
       <button class="m-icon-btn nav__menu-btn" type="button" popovertarget="menu"><span class="u-sr">Open the menu</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"/></svg></button>
@@ -1143,7 +1191,27 @@ html { --ease-b56d90: linear(0, 0.11 2.1%, 0.218 4.3%, 0.319 6.5%, 0.413 8.7%, 0
 <!-- opening: two screens: giant wordmark, a torn portrait sticker with a bubble, a term tape and intro with two buttons; then a statement surrounded by eight greeting bubbles (animation: scene:opening) -->
 <section id="opening" data-8b-section="opening">
   <div class="op__first">
-    <h1 class="op__mark m-display" style="--len:10"><span class="op__mark-in">AIroutes</span></h1>
+    <h1 class="op__mark m-display" style="--len:10"><span class="op__mark-in"><svg class="ar-hero-svg" viewBox="0 0 540 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AIroutes">
+  <defs>
+    <linearGradient id="arGrad-hero" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7B8FF"/>
+      <stop offset="55%" stop-color="#F6F3EB"/>
+      <stop offset="100%" stop-color="#B9F5D8"/>
+    </linearGradient>
+  </defs>
+  <!-- Geometric A chevron with rounded top and centered dot -->
+  <path class="ar-glyph" d="M18 106 L58 22 C62 14 70 14 74 22 L114 106 H92 L66 48 L40 106 Z" fill="url(#arGrad-hero)"/>
+  <circle class="ar-glyph" cx="66" cy="92" r="11" fill="url(#arGrad-hero)"/>
+  <!-- Bold vertical I bar -->
+  <rect class="ar-glyph" x="124" y="16" width="22" height="90" rx="2" fill="url(#arGrad-hero)"/>
+  <!-- Clean light geometric 'routes' -->
+  <text class="ar-glyph" x="160" y="104" fill="url(#arGrad-hero)" font-family="'Inter', 'Schibsted Grotesk', Arial, sans-serif" font-size="104" font-weight="300" letter-spacing="-3">routes</text>
+  <!-- 2-tone Gold Paper Plane -->
+  <g class="ar-plane">
+    <polygon points="468,36 522,12 496,56 486,40" fill="#FBBF24"/>
+    <polygon points="486,40 522,12 496,56" fill="#D97706"/>
+  </g>
+</svg></span></h1>
     <div class="op__grid">
       <div class="op__side">
         <div class="op__tape">
@@ -1915,7 +1983,7 @@ if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAni
   if (reduced) return;
 
   const mark = document.querySelector('.op__mark-in');
-  if (mark && !mark.dataset.split) {
+  if (mark && !mark.dataset.split && !mark.querySelector('svg')) {
     mark.dataset.split = '1';
     const txt = mark.textContent.trim();
     mark.innerHTML = [...txt].map((ch, i) => `<span class="ms-char" style="--ci:${i}">${ch === ' ' ? '&nbsp;' : ch}</span>`).join('');
